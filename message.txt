@@ -1315,7 +1315,7 @@ end
 
 local redzlib = loadstring(game:HttpGet("https://raw.githubusercontent.com/tlredz/Library/refs/heads/main/redz-V5-remake/main.luau"))()
 local Window = redzlib:MakeWindow({
-    Title = "nyann os fram",
+    Title = "nyann os fram v1",
     SubTitle = "by nyann",
     SaveFolder = "taynaiget.json"
 })
@@ -12097,8 +12097,8 @@ end
 StartMainLoops()
 
 Window:Notify({
-  Title = "Tay hub",
-  Content = "Tay hub da comeback",
-  Image = "rbxassetid://96454140798208",
+  Title = "Load success",
+  Content = "nyann",
+  Image = "rbxassetid://86224472741926",
   Duration = 5
 })
