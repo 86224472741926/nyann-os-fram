@@ -1354,7 +1354,7 @@ Tabs.Info:AddDiscordInvite({
 	Description = "nyann community.",
 	Banner = "rbxassetid://86224472741926", 
 	Logo = "rbxassetid://86224472741926",
-	Invite = "https://discord.gg/75HaB35ymY",
+	Invite = "https://discord.gg/Vc2WszrNX",
 	Members = 6777777777, 
 	Online = 3600, 
 })
@@ -1366,7 +1366,7 @@ Tabs.Hop:AddSection("Server Browser")
 local IsHopping = false
 
 local HopToggle = Tabs.Hop:AddToggle({
-    Name = "Auto Hop Full Moon",
+    Name = "Hop Full Moon",
     Default = false,
     Callback = function(Value)
         IsHopping = Value
@@ -1427,9 +1427,9 @@ local HopToggle = Tabs.Hop:AddToggle({
 
                                     -- Hiển thị thông báo với jobid
                                     Window:Notify({
-                                        Title = "Tay hub",
+                                        Title = "nyann",
                                         Content = "Đã vào server: " .. selected,
-                                        Image = "rbxassetid://96454140798208",
+                                        Image = "rbxassetid://86224472741926",
                                         Duration = 5
                                     })
 
